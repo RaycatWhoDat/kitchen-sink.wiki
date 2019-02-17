@@ -1,2 +1,1 @@
-Click on the language you're interested in:
-
+*Click on the language you're interested in:*
