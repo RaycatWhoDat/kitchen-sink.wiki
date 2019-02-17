@@ -1,5 +1,0 @@
-Findings
-
-test
-test
-test
