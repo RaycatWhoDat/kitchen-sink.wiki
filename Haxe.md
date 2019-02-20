@@ -17,3 +17,8 @@
 **Haxe**: requires `haxe`, `neko` to build and run.
 
 > Recursively tries to find a file based on a particular path.
+
+### ScryfallSearch.hx
+**Haxe**: requires `haxe`, `neko` to build and run.
+
+> Searches the Scryfall database to find the information on a Magic: The Gathering card.
